@@ -1,0 +1,188 @@
+{
+  "name": "Infino",
+  "links": {
+    "docs": "https://infino.ai/docs",
+    "github": "https://github.com/infino-ai/infino",
+    "website": "https://infino.ai",
+    "vendor_discussion": "https://github.com/superlinked/VectorHub/discussions/605",
+    "poc_github": "https://github.com/ashishmishra26",
+    "slug": "infino"
+  },
+  "oss": {
+    "support": "full",
+    "source_url": "https://github.com/infino-ai/infino/blob/main/LICENSE",
+    "comment": ""
+  },
+  "license": {
+    "value": "Apache-2.0",
+    "source_url": "https://github.com/infino-ai/infino/blob/main/LICENSE",
+    "comment": ""
+  },
+  "dev_languages": {
+    "value": [
+      "rust"
+    ],
+    "source_url": "https://github.com/infino-ai/infino",
+    "comment": "Python and Node bindings"
+  },
+  "vector_launch_year": 2026,
+  "metadata_filter": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/sql-reference",
+    "comment": "SQL WHERE over the same rows, plus a pushed-down pre-filter for kNN"
+  },
+  "hybrid_search": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/guides/search#hybrid-search",
+    "comment": "BM25 and vector results fused with reciprocal rank fusion"
+  },
+  "facets": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "geo_search": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "multi_vec": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "sparse_vectors": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "bm25": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/guides/indexing",
+    "comment": ""
+  },
+  "full_text": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/guides/search",
+    "comment": ""
+  },
+  "embeddings_text": {
+    "support": "none",
+    "source_url": "https://infino.ai/docs/guides/embeddings",
+    "comment": "Bring your own embeddings in the open source engine"
+  },
+  "embeddings_image": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "embeddings_structured": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "rag": {
+    "support": "full",
+    "source_url": "https://github.com/infino-ai/infino/tree/main/infino-python/examples/rag",
+    "comment": ""
+  },
+  "recsys": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "langchain": {
+    "support": "full",
+    "source_url": "https://pypi.org/project/langchain-infino/",
+    "comment": "Python"
+  },
+  "llamaindex": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/integrations/llama-index",
+    "comment": "llama-index-vector-stores-infino on PyPI"
+  },
+  "managed_cloud": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/cloud",
+    "comment": "Infino Cloud"
+  },
+  "pricing": {
+    "value": "Open source engine is free. Infino Cloud is pay as you go with a 7-day free trial",
+    "source_url": "https://infino.ai/pricing/",
+    "comment": ""
+  },
+  "in_process": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/guides/storage",
+    "comment": "Embedded library, runs in the caller's process"
+  },
+  "multi_tenancy": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "disk_index": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/guides/storage",
+    "comment": "Index stored inside Parquet files on local disk or S3, Azure and GCS object storage"
+  },
+  "ephemeral": {
+    "support": "full",
+    "source_url": "https://infino.ai/docs/guides/storage",
+    "comment": "memory:// storage"
+  },
+  "sharding": {
+    "support": "",
+    "source_url": "",
+    "comment": ""
+  },
+  "doc_size": {
+    "bytes": 0,
+    "unlimited": false,
+    "source_url": "",
+    "comment": ""
+  },
+  "vector_dims": {
+    "value": 4096,
+    "unlimited": false,
+    "source_url": "https://infino.ai/docs/guides/indexing",
+    "comment": ""
+  },
+  "index_types": {
+    "value": [
+      "IVF-BQ"
+    ],
+    "source_url": "https://infino.ai/docs/guides/indexing",
+    "comment": "IVF with 1-bit RaBitQ codes and full-precision rerank, tuned automatically"
+  },
+  "github_stars": {
+    "value": 0,
+    "source_url": "https://github.com/infino-ai/infino",
+    "comment": "",
+    "value_90_days": 0
+  },
+  "docker_pulls": {
+    "value": 0,
+    "source_url": "",
+    "comment": "",
+    "value_90_days": 0
+  },
+  "pypi_downloads": {
+    "value": 0,
+    "source_url": "https://pypi.org/project/infino/",
+    "comment": "",
+    "value_90_days": 0
+  },
+  "npm_downloads": {
+    "value": 0,
+    "source_url": "https://www.npmjs.com/package/@infino-ai/infino",
+    "comment": "",
+    "value_90_days": 0
+  },
+  "crates_io_downloads": {
+    "value": 0,
+    "source_url": "https://crates.io/crates/infino",
+    "comment": "",
+    "value_90_days": 0
+  }
+}
